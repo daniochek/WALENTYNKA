@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>My 💞</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #ffccd5, #ffe5ec);
+        font-family: Arial, sans-serif;
+        overflow: hidden;
+    }
+    .scene {
+        text-align: center;
+    }
+    h1 {
+        color: #c9184a;
+        margin-bottom: 30px;
+    }
+    .monkeys {
+        font-size: 80px;
+        display: flex;
+        gap: 20px;
+        animation: dance 1s infinite alternate;
+    }
+    @keyframes dance {
+        0% { transform: translateY(0) rotate(-5deg); }
+        100% { transform: translateY(-20px) rotate(5deg); }
+    }
+    .hands {
+        font-size: 40px;
+        margin-top: -20px;
+    }
+</style>
+</head>
+<body>
+    <div class="scene">
+        <h1>Teraz już oficjalnie! 🥰</h1>
+        <div class="monkeys">
+            <div>🐒🎀</div>
+            <div>🐒💙</div>
+        </div>
+        <div class="hands">🤝</div>
+    </div>
+</body>
+</html>

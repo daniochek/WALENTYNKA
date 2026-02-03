@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Walentynka 💖</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #ffd1dc, #ffe6f0);
+        font-family: 'Arial', sans-serif;
+    }
+    .card {
+        background: #fff0f6;
+        padding: 40px;
+        border-radius: 25px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        text-align: center;
+        position: relative;
+        max-width: 90%;
+    }
+    h1 {
+        color: #d63384;
+        margin-bottom: 30px;
+    }
+    .hearts {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+    .buttons {
+        margin-top: 30px;
+        position: relative;
+        height: 120px;
+    }
+    button {
+        font-size: 18px;
+        padding: 12px 28px;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: transform 0.2s;
+    }
+    #yes {
+        background-color: #ff4d6d;
+        color: white;
+    }
+    #no {
+        background-color: #ffc2d1;
+        color: #8a2846;
+        position: absolute;
+        left: 50%;
+        top: 60px;
+        transform: translateX(-50%);
+    }
+</style>
+</head>
+<body>
+    <div class="card">
+        <div class="hearts">💗 💕 💖 💞 💘</div>
+        <h1>Czy zostaniesz moją walentynką? 💌</h1>
+        <div class="buttons">
+            <button id="yes" onclick="goYes()">Tak</button>
+            <button id="no">Nie</button>
+        </div>
+    </div>
+
+<script>
+    const noBtn = document.getElementById('no');
+    const container = document.querySelector('.buttons');
+
+    noBtn.addEventListener('mouseenter', () => {
+        const maxX = container.clientWidth - noBtn.offsetWidth;
+        const maxY = container.clientHeight - noBtn.offsetHeight;
+        const x = Math.random() * maxX;
+        const y = Math.random() * maxY;
+        noBtn.style.left = x + 'px';
+        noBtn.style.top = y + 'px';
+    });
+
+    function goYes() {
+        window.location.href = "monkeys.html";
+    }
+</script>
+</body>
+</html>
